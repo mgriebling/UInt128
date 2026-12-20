@@ -4,7 +4,7 @@
 # UInt128/Int128
 
 A 128-bit unsigned/signed integer implementation with optimized multiplication, division, and string conversions.
-The user interface has been changed to be in sync with Apple's unreleased version of the UInt128/Int128.
+The user interface has been changed to be in sync with Apple's released version of the UInt128/Int128.
 
 This package is usually around ten times faster than other UInt128 implementations and roughly the same
 speed as Apple's implementation. If you find something faster, please let me know.
