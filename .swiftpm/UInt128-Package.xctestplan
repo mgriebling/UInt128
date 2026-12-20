@@ -1,0 +1,25 @@
+{
+  "configurations" : [
+    {
+      "id" : "042F343E-3DD4-4AF5-B99A-03951E7E0CC8",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : false,
+    "performanceAntipatternCheckerEnabled" : true
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:",
+        "identifier" : "UInt128Tests",
+        "name" : "UInt128Tests"
+      }
+    }
+  ],
+  "version" : 1
+}

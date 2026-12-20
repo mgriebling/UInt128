@@ -2,6 +2,18 @@
 [![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fmgriebling%2FUInt128%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/mgriebling/UInt128)
 
 # UInt128/Int128
+I'm sorry to say that you no longer need this package. Apple has now fully integrated 128-bit integers (both signed and unsigned) into the latest Swift release. If you didn't know, then you need to get out more 😉. At any rate, I will no longer be supporting this library and will likely send it to be archived. (You'll still be able to see and use it but it is dead to me. 🥲) Well onward and upward—maybe next we'll do a UInt256-/Int256-bit package. 🙂 At any rate, I'll be spending a bit of time removing this package in all the places that I've used it.  BTW, for anyone not believing me here an example of what Swift can do now:
+```swift
+   let x = Int128.max
+   let y = Int64.max
+   print("128-bit Ints are real \(String(x, radix: 16)) or \(x)")
+   print("64-bit Ints are passé \(String(y, radix: 16)) or \(y)")
+```
+produces the following:
+```
+128-bit Ints are real 7fffffffffffffffffffffffffffffff or 170141183460469231731687303715884105727
+64-bit Ints are passé 7fffffffffffffff or 9223372036854775807
+```
 
 A 128-bit unsigned/signed integer implementation with optimized multiplication, division, and string conversions.
 The user interface has been changed to be in sync with Apple's released version of the UInt128/Int128.
